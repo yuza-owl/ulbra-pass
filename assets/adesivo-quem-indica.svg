@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 800">
+  <!-- Generator: Adobe Illustrator 31.0.1, SVG Export Plug-In . SVG Version: 2.1.5 Build 8)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Gradiente_sem_nome_101);
+      }
+
+      .st1 {
+        letter-spacing: -.05em;
+      }
+
+      .st2 {
+        isolation: isolate;
+      }
+
+      .st3 {
+        fill: url(#Gradiente_sem_nome_5);
+        mix-blend-mode: multiply;
+        opacity: .51;
+      }
+
+      .st4 {
+        fill: #fff;
+        font-family: Inter-Bold, Inter;
+        font-size: 101.71px;
+        font-weight: 700;
+      }
+
+      .st5 {
+        letter-spacing: -.05em;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_101" data-name="Gradiente sem nome 101" x1="856.28" y1="452.31" x2="1327.51" y2="1497.71" gradientTransform="translate(-777.82 -364.69) rotate(-9.54)" gradientUnits="userSpaceOnUse">
+      <stop offset=".26" stop-color="#b9d494"/>
+      <stop offset=".27" stop-color="#b4d192"/>
+      <stop offset=".39" stop-color="#95bc88"/>
+      <stop offset=".5" stop-color="#7fad81"/>
+      <stop offset=".61" stop-color="#71a57d"/>
+      <stop offset=".71" stop-color="#6da27c"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_5" data-name="Gradiente sem nome 5" x1="886.63" y1="649.89" x2="1425.18" y2="1489.38" gradientTransform="translate(-777.82 -364.69) rotate(-9.54)" gradientUnits="userSpaceOnUse">
+      <stop offset=".44" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".61" stop-color="#1d1d1b" stop-opacity=".5"/>
+      <stop offset=".64" stop-color="#4e4e4d" stop-opacity=".39"/>
+      <stop offset=".66" stop-color="#eaeaea" stop-opacity=".05"/>
+      <stop offset=".66" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g class="st2">
+    <g id="Camada_1">
+      <g>
+        <g>
+          <circle class="st0" cx="450" cy="400" r="343.82"/>
+          <text class="st4" transform="translate(209.43 377.31) rotate(-9.54)"><tspan class="st5"><tspan x="0" y="0">Indicou, </tspan></tspan><tspan class="st1"><tspan x="0" y="95.8">matriculou, </tspan></tspan><tspan class="st1"><tspan x="0" y="191.6">ganhou.</tspan></tspan></text>
+        </g>
+        <circle class="st3" cx="450" cy="400" r="343.82"/>
+      </g>
+    </g>
+  </g>
+</svg>
