@@ -26,12 +26,15 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
 .skip { position: fixed; z-index: 3; top: .5rem; left: .5rem; padding: .8rem; background: white; transform: translateY(-150%); }
 .skip:focus { transform: translateY(0); }
 .header-row, .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5rem; }
+.site-header { background: #075b52; color: var(--paper); }
 .site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
 .site-header nav a, .footer-row > a { text-decoration: none; font-weight: 700; }
+.site-header a:focus-visible { outline-color: var(--gold); }
 .brand { display: inline-flex; flex: 0 0 auto; align-items: center; }
 .brand img { width: clamp(8.75rem, 17vw, 12rem); height: auto; }
 .button { display: inline-flex; justify-content: center; align-items: center; min-height: 3.4rem; padding: .75rem 1.55rem; border: 0; border-radius: 100vmax; background: var(--section-gradient); color: white; font-weight: 800; text-decoration: none; }
 .button:not(:disabled):hover { filter: brightness(.9); }
+.site-header .button { background: var(--paper); color: #075b52; }
 .compact { min-height: 2.65rem; padding: .55rem 1rem; }
 .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--paper); }
 .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; min-height: 36rem; }
@@ -172,13 +175,14 @@ details[open] summary::after { content: '−'; }
   .header-row { min-height: 4.25rem; }
   .site-header nav { display: none; }
   .hero-grid, .faq-grid, .signup-grid { grid-template-columns: 1fr; }
-  .hero-copy { padding-block: clamp(12rem, 55vw, 19rem) 2rem; }
-  .hero-photo { object-position: 65% top; }
+  .hero-copy { padding-block: clamp(15.6rem, 71.5vw, 24.7rem) 2rem; }
+  .hero-visual { bottom: auto; height: clamp(18.2rem, 85.8vw, 28.6rem); }
+  .hero-photo { object-position: 78% top; }
   .hero-visual::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(0deg, #f5f5f3 36%, #f5f5f3ed 52%, #f5f5f338 74%, transparent 89%);
+    background: linear-gradient(to bottom, transparent 55%, var(--paper) 90%);
   }
   .seal { width: 7.8rem; right: .25rem; bottom: .5rem; }
   .steps, .reward-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
