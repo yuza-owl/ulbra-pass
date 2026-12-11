@@ -27,15 +27,7 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
 .skip:focus { transform: translateY(0); }
 .header-row, .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5rem; }
 .site-header { background: #075b52; color: var(--paper); }
-.header-actions, .site-header nav, .header-links {
-  display: flex;
-  align-items: center;
-  gap: .5rem clamp(1rem, 3vw, 2.5rem);
-}
-.header-actions, .header-links { flex-wrap: wrap; justify-content: flex-end; }
-.header-actions { min-width: 0; }
-.site-header nav { max-width: 100%; }
-.header-links { min-width: 0; text-align: right; }
+.site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
 .site-header nav a, .footer-row > .brand, .footer-links > a { text-decoration: none; font-weight: 700; }
 .site-header a:focus-visible { outline-color: var(--gold); }
 .brand { display: inline-flex; flex: 0 0 auto; align-items: center; }
@@ -191,9 +183,8 @@ details[open] summary::after { content: '−'; }
 @media (max-width: 40rem) {
   .wrap { width: min(100% - 2rem, 72rem); }
   .footer-row { gap: .75rem; }
-  .header-row { min-height: 4.25rem; padding-block: .5rem; }
-  .header-actions { flex-direction: column; align-items: flex-end; }
-  .site-header .header-values { display: none; }
+  .header-row { min-height: 4.25rem; }
+  .site-header nav { display: none; }
   .hero-grid, .faq-grid, .signup-grid { grid-template-columns: 1fr; }
   .hero-copy { padding-block: clamp(15.6rem, 71.5vw, 24.7rem) 2rem; }
   .hero-visual { bottom: auto; height: clamp(18.2rem, 85.8vw, 28.6rem); }
